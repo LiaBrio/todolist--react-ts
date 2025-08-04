@@ -1,0 +1,18 @@
+.todo-item{
+    width: 100px;
+    text-align: center;
+    list-style: none;
+    width: 100%;
+    /* margin: 0 auto; */
+    border-bottom: 1px solid #000;
+}
+.sentanceLine{
+    text-decoration-line: line-through;
+}
+.todo-item__delete{
+    cursor: pointer;
+    display: inline-block;
+    margin-left: 10px;
+    vertical-align: middle;
+    
+}

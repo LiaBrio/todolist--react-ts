@@ -1,0 +1,9 @@
+.containBox{
+    border: 1px solid black;
+    /* width: 1500px; */
+    text-align: center;
+    /* min-height: 100vh; */
+    padding: 100px 100px;
+    margin-top: 100px;
+    
+}
